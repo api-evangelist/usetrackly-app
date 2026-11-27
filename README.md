@@ -1,4 +1,4 @@
-# usetrackly-app
+# Trackly
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usetrackly-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usetrackly.app/
+Trackly (usetrackly.app) is a job search and application tracking platform designed for students, recent graduates, and MBA candidates. It helps users discover roles early, organize their applications, and apply quickly. The service is free to start and offers features like personalized job recommendations, application status tracking, and a streamlined workflow for managing the job hunt process.
+
+**Areas:** Job Search · Student Recruiting · AI Agent · Career Page Monitoring
+
+## Trackly on APIs.io
+
+Everything profiled for Trackly is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usetrackly-app/](https://apis.io/providers/usetrackly-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Trackly Companies API](https://apis.io/apis/usetrackly-app/usetrackly-app-companies-api/) — List and search companies with hiring activity.
+- [Trackly Jobs API](https://apis.io/apis/usetrackly-app/usetrackly-app-jobs-api/) — Search and retrieve job postings.
+- [Trackly User API](https://apis.io/apis/usetrackly-app/usetrackly-app-user-api/) — Authenticated user's profile and preferences.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trackly Agentic Access](https://apis.io/agentic-access/usetrackly-app/usetrackly-app-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CompanyList](https://apis.io/schemas/usetrackly-app/usetrackly-app-company-list/)
+- [CompanyListCountsUnavailable](https://apis.io/schemas/usetrackly-app/usetrackly-app-company-list-counts-unavailable/)
+- [CompanySearch](https://apis.io/schemas/usetrackly-app/usetrackly-app-company-search/)
+- [JobDetailResponse](https://apis.io/schemas/usetrackly-app/usetrackly-app-job-detail-response/)
+- [JobList](https://apis.io/schemas/usetrackly-app/usetrackly-app-job-list/)
+- [Me](https://apis.io/schemas/usetrackly-app/usetrackly-app-me/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usetrackly App Context](https://apis.io/jsonld/usetrackly-app/usetrackly-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trackly API Rules](https://apis.io/rules/usetrackly-app/usetrackly-app-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trackly Authentication](https://apis.io/security/usetrackly-app/usetrackly-app-authentication/)
+- [Trackly Domain Security](https://apis.io/security/usetrackly-app/usetrackly-app-domain-security/)
+- [Trackly Vulnerability Disclosure](https://apis.io/security/usetrackly-app/usetrackly-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trackly Plans Pricing](https://apis.io/plans/usetrackly-app/usetrackly-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usetrackly.app/)
+- [Documentation](https://usetrackly.app/guides)
+- [API reference](https://usetrackly.app/developers/reference)
+- [Pricing](https://usetrackly.app/pricing)
+- [Support](https://usetrackly.app/support)
+- [Changelog](https://usetrackly.app/changelog)
+- [Terms of service](https://usetrackly.app/terms)
+- [Privacy policy](https://usetrackly.app/privacy)
+
+## API Evangelist rating
+
+**Kin Score 63.5** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 74.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 59.1 |
+
+**Agent readiness 39.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usetrackly-app/](https://apis.io/providers/usetrackly-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trackly: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usetrackly-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
